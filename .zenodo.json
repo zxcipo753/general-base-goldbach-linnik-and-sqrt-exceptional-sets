@@ -1,8 +1,8 @@
 {
-  "title": "Unconditional Square-Root Exceptional Sets and Sublinear General-Base Goldbach–Linnik Bounds",
+  "title": "Unconditional Multi-Base and Shifted Goldbach–Linnik Theorems, Square-Root Exceptional Sets, and the Cost of Simultaneous Fourier Contraction",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "publication_date": "2026-12-12",
   "creators": [
     {
@@ -17,21 +17,22 @@
     }
   ],
   "license": "MIT",
-  "description": "<p>For every fixed integer base b of at least two, every fixed positive integer r and every epsilon &gt; 0, the ordered count of representations of n as two primes and r positive powers of b has an asymptotic formula outside O(X<sup>1/2+epsilon</sup>) exceptions of the admissible parity in [X/2, X]. The leading term averages the Goldbach singular series over the exponents. The formulas hold with logarithmic prime weights and without weights, for both a truncated exponent range and the full range.</p><p>Separating the pole and Dirichlet zeros close to one before taking a fourth moment leaves a sum over pairs of zeros with a conductor divisibility condition. Averaging one exponent makes its contribution negligible even in the presence of a possible exceptional real zero. A Bombieri-Vinogradov projection accounts for at least half the diagonal mass on the set where the lacunary mean is small.</p><p>Every sufficiently large even integer is a sum of two primes and exactly K positive powers of b for (b, K) equal to (3, 6), (4, 8), (5, 8), (6, 8) or (10, 10). Repeated exponents are allowed. For arbitrary fixed b an explicit even choice is at most (16 + o(1)) times the square root of b as b tends to infinity. For the scalar large-deviation threshold r<sub>b</sub>, the product b(1 - r<sub>b</sub>) tends to pi/e. Products of lacunary means at frequencies 1, 2, 4 and successive powers of two yield the sublinear bound.</p>",
+  "description": "<p>Fix a nonempty list of integer bases at least two, allowing repetitions. We count ordered representations of n by the sum or difference of two primes at most X and a signed shift s containing one positive integer power of each listed base. For prime sums with positive shifts the targets satisfy X/2 ≤ n ≤ X. For prime differences with arbitrary shift signs they satisfy −X ≤ n ≤ X. For every δ &gt; 0 the weighted and unweighted formulas hold outside a common set of O(X<sup>1/2+δ</sup>) targets of the admissible parity, for both short and full exponent boxes.</p><p>Let D be the number of exponent tuples in the box, E the uniform average over them, h = n − s and S(h) the Goldbach singular series, with S(0) = 0. The logarithmically weighted count R satisfies R/D = E[V_ε(h) S(h)] + o(X). The overlap length V_ε(h) equals max(h, 0) for sums (ε = +1) and max(X − |h|, 0) for differences (ε = −1). Dividing the right-hand side by (log X)<sup>2</sup> gives the normalized unweighted count. For differences we assert relative error only on fixed interior subintervals |n| ≤ (1 − η)X with 0 &lt; η &lt; 1. At the boundary the bounds are additive.</p><p>Pointwise representations hold unconditionally for both orientations. For sums the primes are below n. For differences the primes are below (1+η)n for every fixed η &gt; 0, and one extra positive power suffices for the cutoff n. In bases 2, 3, 4, 5, 6, 7, 8, 9, 10 and 12 respectively, the counts for powers of one sign are 6, 6, 7, 8, 8, 9, 10, 10, 10 and 11. For every split using both signs they are 5, 5, 5, 6, 6, 6, 7, 7, 7 and 8. The positive mixed lists (2, 3), (2, 5), (3, 5) and (2, 3, 5) admit multiplicities (4, 2), (4, 2), (4, 4) and (3, 1, 2), respectively.</p><p>One power of each of 2, 3, 5, 6, 7, 10, 11, 12 and 13 together with 14, 17 and 23 for odd targets or 15, 17 and 23 for even targets suffices with arbitrary signs. The first thirteen, the first fourteen and all forty non-perfect-powers in [2, 50] work with their respective parities. The forty-base case proves Kong’s theorem without the generalized Riemann hypothesis.</p><p>For every base b an explicit even count K(b) ≤ (2.45 + o(1))√b works for every prescribed sign split. A convex combination of products of lacunary means that contracts to H in (0, 1) outside sets of measure O<sub>b</sub>(X<sup>−1/2−κ</sup>) for some κ &gt; 0 requires cost at least (2 log(1/H) − o(1))√b, counting each frequency with its absolute value. This constant is exact for real nonnegative exponents of the moduli.</p>",
   "keywords": [
     "Goldbach-Linnik problem",
-    "additive number theory",
+    "prime sums and differences",
     "exceptional sets",
     "lacunary exponential sums",
     "circle method",
     "Dirichlet L-functions",
     "zero-density estimates",
     "Bombieri-Vinogradov theorem",
+    "Fourier contraction",
     "large deviations"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/zxcipo753/general-base-goldbach-linnik-and-sqrt-exceptional-sets/tree/v1.0.0",
+      "identifier": "https://github.com/zxcipo753/general-base-goldbach-linnik-and-sqrt-exceptional-sets/tree/v2.0.0",
       "relation": "isSupplementedBy",
       "scheme": "url",
       "resource_type": "software"

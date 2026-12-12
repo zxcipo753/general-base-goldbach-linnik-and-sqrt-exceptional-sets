@@ -7,3 +7,6 @@ __pycache__/
 *.pyc
 release/
 *_LOCAL_ONLY.md
+
+_prompt_*.md
+_codex_*.log
