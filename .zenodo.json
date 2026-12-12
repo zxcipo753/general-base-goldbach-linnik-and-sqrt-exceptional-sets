@@ -1,0 +1,40 @@
+{
+  "title": "Unconditional Square-Root Exceptional Sets and Sublinear General-Base Goldbach–Linnik Bounds",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    }
+  ],
+  "license": "MIT",
+  "description": "<p>For every fixed integer base b of at least two, every fixed positive integer r and every epsilon &gt; 0, the ordered count of representations of n as two primes and r positive powers of b has an asymptotic formula outside O(X<sup>1/2+epsilon</sup>) exceptions of the admissible parity in [X/2, X]. The leading term averages the Goldbach singular series over the exponents. The formulas hold with logarithmic prime weights and without weights, for both a truncated exponent range and the full range.</p><p>Separating the pole and Dirichlet zeros close to one before taking a fourth moment leaves a sum over pairs of zeros with a conductor divisibility condition. Averaging one exponent makes its contribution negligible even in the presence of a possible exceptional real zero. A Bombieri-Vinogradov projection accounts for at least half the diagonal mass on the set where the lacunary mean is small.</p><p>Every sufficiently large even integer is a sum of two primes and exactly K positive powers of b for (b, K) equal to (3, 6), (4, 8), (5, 8), (6, 8) or (10, 10). Repeated exponents are allowed. For arbitrary fixed b an explicit even choice is at most (16 + o(1)) times the square root of b as b tends to infinity. For the scalar large-deviation threshold r<sub>b</sub>, the product b(1 - r<sub>b</sub>) tends to pi/e. Products of lacunary means at frequencies 1, 2, 4 and successive powers of two yield the sublinear bound.</p>",
+  "keywords": [
+    "Goldbach-Linnik problem",
+    "additive number theory",
+    "exceptional sets",
+    "lacunary exponential sums",
+    "circle method",
+    "Dirichlet L-functions",
+    "zero-density estimates",
+    "Bombieri-Vinogradov theorem",
+    "large deviations"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/general-base-goldbach-linnik-and-sqrt-exceptional-sets/tree/v1.0.0",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}
